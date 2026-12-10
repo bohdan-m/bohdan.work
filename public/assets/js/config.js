@@ -9,5 +9,5 @@
 window.SITE = {
   bookingUrl: "https://cal.com/bohdan-matvieiev/intro-call",
   email: "hello@bohdan.work",
-  linkedin: ""
+  linkedin: "https://www.linkedin.com/in/bohdan-matvieiev/"
 };
