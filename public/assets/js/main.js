@@ -326,7 +326,7 @@
     }
   }
 
-  /* ---------- Local time in Brno ---------- */
+  /* ---------- Local time in Prague ---------- */
   var clocks = document.querySelectorAll("[data-clock]");
   if (clocks.length && window.Intl) {
     var fmt = new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Prague" });
